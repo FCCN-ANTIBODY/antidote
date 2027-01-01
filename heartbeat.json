@@ -2,13 +2,13 @@
   "schema": "antidote.heartbeat/v1",
   "self": "antidote",
   "constitution": "",
-  "at": "2026-12-01T23:51:12.714Z",
+  "at": "2027-01-01T13:38:37.623Z",
   "buckets": [],
   "ledger_head": null,
   "sig": {
     "alg": "ed25519",
-    "by": "key:sha256:8286d7cc69b5ef8c2b8dc616bd695326ccc8ae3720d564461528c1c6e48cdeed",
-    "key": "S6YiXmUIcWby2lKTQTNi7i5N3pDPlTeSoW2243RfnXk=",
-    "signature": "A7ZOpkg1lVwuoACSl4pFbyMTAKQAPkIHvYTkF+T2jQtsi42gU/9Pfe9DD1JZ4WNBgJGkkiNeb7j94PP27jATBg=="
+    "by": "key:sha256:37a7cf1db9115c35b02314b4b41964fda6ef44d269edab92b014fdc5cf1dfcdc",
+    "key": "3M6mZ9YS63jTJwv/zXYjmQxCM1BECeJPOWK0x+YvBfk=",
+    "signature": "xjrds7ssptUEP6/k9DlsEIepBqIKcm8HycrMEaBd7IHHIUrNPl9vKUf/zfmmFlLS40Ar/De8cjKvGotv0PW4CA=="
   }
 }
